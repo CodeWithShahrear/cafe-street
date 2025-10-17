@@ -1,0 +1,529 @@
+:root {
+	--primary: #ff902b;
+	--secondary: #2f2105;
+	--accents: #f9d9aa;
+	--light: #7e7d7a;
+    --font-family: "Poppins", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Default Css Start */
+body{
+    font-family: var(--font-family);
+}
+
+a{
+    text-decoration: none;
+}
+img{
+    max-width: 100%;
+}
+ul li{
+    list-style: none;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Default Css End */
+/* Navbar Css Start */
+nav{
+background: #f6ebda;
+padding: 20px 0;
+}
+#nav-section .row{
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.nav-logo{
+   width:20% ;
+}
+.nav-menu {
+    width: 50%;
+    text-align: right;
+}
+.nav-menu ul li{
+    display: inline-block;
+    margin-right: 30px;
+}
+
+.nav-menu ul li a{
+    font-weight: 400;
+    font-size: 18px;
+    color: #000;
+}
+.nav-menu ul li .primary{
+    color: var(--primary);
+}
+
+.nav-search{
+    width: 30%;
+    text-align: right;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.n-search{
+    position: relative;
+    margin-right: 20px;
+}
+.n-search input{
+    border-radius: 35px;
+    width: 222px;
+    height: 40px;
+    font-weight: 400;
+    font-size: 17px;
+    color: #929292;
+    padding-left: 40px;
+    border: none;
+}
+.n-search input:focus{
+    outline: 2px solid var(--primary);
+}
+.n-search span {
+    position: absolute;
+    right: 130px;
+    color: #929292;
+    font-size: 20px;
+    cursor: pointer;
+    top: 9px;
+    display: inline-block;
+    left: -15px;
+    right: 187px;
+}
+
+.nav-search img:first-child{
+  width: 222px;
+  display: inline-block
+}
+
+.nav-search img:last-child{
+    width: 30px;
+}
+/* Navbar Css End */
+/* Banner Css Start */
+#banner-section{
+    background: url(../images/Rectangle\ 9.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 900px;
+
+}
+
+#banner-section .row{
+    justify-content: space-between;
+    padding: 100px 0 150px;
+    align-items: center;
+}
+
+.banner-content{
+    width: 50%;
+}
+.banner-content h1{
+    font-weight: 600;
+    font-size: 48px;
+    color: var(--secondary);
+    margin-bottom: 24px;
+}
+.banner-content span{
+    display: inline-block;
+    color: var(--primary);
+}
+.banner-content p{
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--light);
+    margin-bottom: 32px;
+}
+.btn{
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    color: #fff;
+    border-radius: 33px;
+    padding: 12px 32px;
+    box-shadow: 0 4px 32px 0 rgba(223, 195, 124, 0.25);
+    background: var(--secondary);
+    display: inline-block;
+}
+.btn span{
+    margin-left: 10px;
+    background-color: var(--primary);
+    height: 24px;
+    width: 24px;
+    display: inline-block;
+    color: #fff;
+    line-height: 24px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+.banner-content .btn-no-style{
+    background: transparent;
+    color: #f4ae26;
+    margin-left: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    border-radius: 33px;
+    padding: 15px 32px;
+    display: inline-block;
+    transition: all 0.5s ease;
+
+}
+.banner-content .btn-no-style:hover{
+    background: var(--secondary);
+    color: #fff;
+
+}
+.banner-image{
+    width: 50%;
+}
+/* banner secsiton css end */
+/* About Section Css start */
+#card-section {
+    transform: translateY(-151px);
+}
+#card-section .row{
+    align-items: center;
+    justify-content: space-around;
+}
+#card-section .nice-image{
+    background: url(../images/Rectangle\ 2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 64px;
+
+}
+#card-section .heading {
+    font-weight: 600;
+    font-size: 32px;
+    letter-spacing: 0.04em;
+    color: #000;
+    transform: translateY(-164px);
+}
+#card-section span{
+    border-bottom:4px solid #ff902b;
+}
+.about-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px 20px;
+    box-shadow: 10px 10px 32px 0 rgba(0, 0, 0, 0.25);
+    height: 385px;
+    width: calc(30%-20px);
+    transform: translateY(-100px);
+}
+.card-img{
+    width: 307px;
+    position: relative;
+}
+
+.card-content .row{
+    justify-content: space-between;
+}
+.content{
+    width: 80%;
+}
+.price{
+   width: 20%;
+}
+.content h2{
+    font-weight: 600;
+    font-size: 24px;
+    letter-spacing: 0.04em;
+    color: var(--secondary);
+    margin: 12px 0;
+}
+.content .btn-card {
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.04em;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    border-radius: 8px;
+    padding: 8px 16px;
+    margin-top: 30;
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.price h2{
+font-weight: 700;
+font-size: 24px;
+letter-spacing: 0.04em;
+color: var(--secondary);
+margin: 12px 0;
+
+}
+.price img{
+    width: 43px;
+    height: 43px;
+
+}
+.rating {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    border-radius: 50px;
+    padding: 10px 20px;
+    background: #fff;
+    box-shadow: 0 4px 32px 0 rgba(223, 195, 124, 0.25);
+    display: flex;
+    border: 4px solid var(--primary);
+}
+.rating span {
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    color: var(--secondary);
+    border-bottom: none;
+    display: inline-block;
+
+}
+.rating i {
+    color: #ff902b;
+    margin-left: 5px;
+}
+/* About Section Css End */
+/* Service section Css start */
+#service-secton{
+    padding-bottom: 120px ;
+}
+#service-secton .row{
+    justify-content: space-between;
+    align-items: center;
+}
+#service-secton h2{
+    font-weight: 600;
+    font-size: 32px;
+    letter-spacing: 0.04em;
+    color: #000;
+    margin-bottom: 32px;
+}
+
+#service-secton span{
+    border-bottom:4px solid #ff902b;
+}
+.service-card{
+    padding: 16px 24px;
+    width: 32%;
+    text-align: center;
+    box-shadow: 0 4px 32px 0 rgba(229, 190, 93, 0.25);
+    border-radius: 20px;
+}
+.service-card img{
+    width: 159px;
+    margin-bottom: 40px;
+}
+.service-card h3{
+    font-weight: 600;
+    font-size: 24px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+.service-card p{
+    font-weight: 400;
+    font-size: 18px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    color: #000;
+}
+/* Service section Css End */
+/* About Section Start */
+#about-section {
+    background: url(../images/about-image\ 2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 484px;
+    margin: 100px 0 0 0;
+}
+#about-section .row{
+    align-items: center;
+    justify-content: space-between;
+}
+.about-image{
+    width: 50%;
+}
+.about-image img{
+    width: 370px;
+    transform: translateY(-20%);
+}
+.about-text{
+    width: 50%;
+}
+.about-text h2{
+font-weight: 600;
+font-size: 32px;
+letter-spacing: 0.04em;
+color: #000;
+margin-bottom: 23px;
+}
+.about-text h2 span{
+    border-bottom: 4px solid var(--primary);
+}
+
+.about-text h3{
+    font-weight: 600;
+    font-size: 24px;
+    letter-spacing: 0.04em;
+    color: #000;
+    margin-bottom: 15px;
+}
+.about-text p{
+    font-weight: 400;
+    font-size: 18px;
+    letter-spacing: 0.04em;
+    color: var(--light);
+    margin-bottom: 32px;
+    width: 478px;
+}
+/* About Scetion End */
+/* Special Menu Section Start */
+
+#menu-section{
+    padding: 100px 0;
+}
+#menu-section .row{
+    justify-content: space-between;
+
+}
+#menu-section .about-card{
+    margin-bottom: 30px;
+    transform: translate(0);
+    margin-top: 30px;
+}
+#menu-section .s-heading {
+font-weight: 600;
+font-size: 32px;
+letter-spacing: 0.04em;
+color: #000;
+}
+#menu-section span{
+    border-bottom: 4px solid var(--primary);
+}
+/* Special Menu Scetion End */
+/* about us section  Start */
+.about-us-section{
+    background: url(../images/bg-image.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-bottom: 100px;
+
+}
+.about-us-section .row{
+    justify-content: space-between;
+    align-items: center;
+    height: 484px;
+
+}
+.about-text{
+    width: 40%;
+}
+.about-slider{
+    width: 60%;
+}
+.slider-image{
+    /* width: 33%; */
+    position: relative;
+}
+.slider-image img{
+    width: 213px;
+    height: 280px;
+    border-radius: 10px;
+}
+.slider-text{
+    border: 6px solid rgba(255, 211, 144, 0.98);
+    border-radius: 8px;
+    padding: 12px;
+    width: 226px;
+    background: #ffcb7c;
+    position:absolute;
+    bottom: 30px;
+    left: 22px;
+}
+.slider-text h3{
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 0.04em;
+    color: var(--secondary);
+}
+.slider-text p{
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    color: var(--secondary);
+}
+/* about us section End */
+/* call to action Section Start */
+#cta-section{
+    margin-bottom: 100px;
+}
+#cta-section .row{
+    background: url(../images/call\ to\ action\ .png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 24px;
+    height: 392px;
+    align-items: center;
+    justify-content: center;
+}
+.call-to-action{
+    text-align: center;
+    justify-content: center;
+}
+.call-to-action h2{
+    font-weight: 600;
+    font-size: 32px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 26px;
+}
+.c-action{
+    width: 650px;
+    margin: auto;
+    position: relative;
+}
+.call-to-action input{
+    border-radius: 42px;
+    width: 486px;
+    height: 54px;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.04em;
+    color: var(--light);
+    padding-left: 16px;
+    margin-left: 16px;
+}
+.call-to-action .btn {
+    border-radius: 33px;
+    padding: 12px 32px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    color: #fff;
+    transform: translateX(-150px);
+    position: absolute;
+    top: 7px;
+    right: -67px;
+    transition: all 0.3s ease;
+}
+.call-to-action .btn:hover{
+    background: #000;
+}
+/* call to action Section Start */
+/* Hamburger Menu Styles */
